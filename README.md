@@ -1,7 +1,6 @@
-# Hi there, I'm Lucas Idalgo 👋
+# Lucas Idalgo
 
 **Software Engineer | Backend Developer** 
-📍 *Franca, São Paulo, Brazil*
 
 ---
 
