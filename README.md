@@ -58,4 +58,3 @@ I am a Software Engineer with over 5 years of experience building corporate syst
 
 * 💼 **LinkedIn**: [linkedin.com/in/lucas-idalgo](https://www.linkedin.com/in/lucas-idalgo)
 * 📧 **Email**: [lucasidalgodossantos@gmail.com](mailto:lucasidalgodossantos@gmail.com)
-* 📱 **Phone**: +55 (16) 99285-3835
